@@ -1,7 +1,7 @@
 {
   "last_level": "LOW",
-  "last_alert_ts": 1796583524,
-  "last_block": 26573102,
-  "last_gas_gwei": 0.12,
-  "updated_at_utc": "2026-12-06 18:58:44 UTC"
+  "last_alert_ts": 1796605306,
+  "last_block": 26574916,
+  "last_gas_gwei": 0.1,
+  "updated_at_utc": "2026-12-07 01:01:47 UTC"
 }
